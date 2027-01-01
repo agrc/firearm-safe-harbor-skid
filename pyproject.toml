@@ -21,7 +21,7 @@ dependencies = [
   "ugrc-palletjack==6.1.1",
   "ugrc-supervisor==3.3.*",
   "arcgis>=2.4.1.3",
-  "pandas>=2.1.4",
+  "pandas>=3.1.2",
   "google-auth>=2.40.3",
   "google-api-python-client>=2.179.0",
 ]
