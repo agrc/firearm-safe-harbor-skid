@@ -22,7 +22,7 @@ dependencies = [
   "ugrc-supervisor==3.3.*",
   "arcgis>=2.4.1.3",
   "pandas>=2.1.4",
-  "google-auth>=2.40.3",
+  "google-auth>=2.63.7",
   "google-api-python-client>=2.179.0",
 ]
 
